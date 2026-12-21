@@ -1,0 +1,61 @@
+{
+  "name": "nodejs-full-pack",
+  "displayName": "Node.js Full Pack",
+  "description": "Node.js development Pack.",
+  "version": "0.0.2",
+  "publisher": "EstevamSouza",
+  "sponsor": {
+    "url": "https://github.com/sponsors/estevam5s"
+  },
+  "author": {
+    "email": "estevamsouzalaureth@gmail.com",
+    "name": "Estevam Souza",
+    "url": "https://github.com/estevam5s"
+  },
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
+  "preview": true,
+  "engines": {
+    "vscode": "^1.10.0"
+  },
+  "icon": "nodejs-dark-icon.png",
+  "galleryBanner": {
+    "color": "#333333",
+    "theme": "dark"
+  },
+  "keywords": [
+    "node",
+    "nodejs",
+    "javascript"
+  ],
+  "categories": [
+    "Extension Packs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/nodejs-full-pack.git"
+  },
+  "homepage": "https://github.com/estevam5s/nodejs-full-pack#readme",
+  "bugs": {
+    "url": "https://github.com/estevam5s/nodejs-full-pack/issues"
+  },
+  "license": "MIT",
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "empacotar": "npx --yes @vscode/vsce@3 package"
+  },
+  "extensionDependencies": [
+    "dbaeumer.vscode-eslint",
+    "xabikos.javascriptsnippets",
+    "jasonnutter.search-node-modules",
+    "eg2.vscode-npm-script",
+    "christian-kohler.npm-intellisense",
+    "christian-kohler.path-intellisense",
+    "prashaantt.node-tdd",
+    "mikestead.dotenv",
+    "EditorConfig.EditorConfig",
+    "apollographql.vscode-apollo"
+  ]
+}
